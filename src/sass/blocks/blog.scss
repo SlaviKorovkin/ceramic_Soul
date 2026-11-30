@@ -33,4 +33,8 @@
     font-weight: 400;
     line-height: normal;
   }
+  &__img {
+    max-inline-size: calc(100% + 2px);
+    transform: translateX(-1px) translateY(-1px);
+  }
 }
