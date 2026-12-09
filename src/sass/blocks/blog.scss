@@ -61,3 +61,26 @@
     }
   }
 }
+
+@media screen and (min-width: 1200px) {
+  .blog {
+    &__wrapper {
+      align-items: flex-start;
+    }
+    &__card {
+      width: calc((100% - 50px) / 2);
+    }
+    &__img {
+      height: 240px;
+      object-fit: cover;
+    }
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .blog {
+    &__wrapper {
+      align-items: stretch;
+    }
+  }
+}
