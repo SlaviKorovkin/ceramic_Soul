@@ -10,8 +10,38 @@
   }
   &__text {
     margin-top: 35px;
-    p + p {
-      margin-top: 20px;
+    color: $dark;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .about {
+    &__img {
+      padding: 0 60px;
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .about {
+    &__img {
+      padding: 0;
+      width: calc(100% - 20px);
+      height: auto;
+    }
+    &__text {
+      margin-top: 0;
+    }
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .about {
+    &__text {
+      font-size: 20px;
     }
   }
 }
