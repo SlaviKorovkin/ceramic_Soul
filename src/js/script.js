@@ -69,9 +69,9 @@ try {
 } catch (e) {}
 
 try {
-  const validator = new JustValidate('form');
+  const validatorTouch = new JustValidate('.touch__form');
 
-  validator
+  validatorTouch
     .addField('#name', [
       {
         rule: 'required',
@@ -80,7 +80,7 @@ try {
       {
         rule: 'minLength',
         value: 2,
-        errorMessage: '2 char!',
+        errorMessage: 'Minimum 2 char!',
       },
     ])
     .addField('#email', [
@@ -119,6 +119,41 @@ try {
         errorsContainer: document
           .querySelector('#checkbox')
           .parentElement.parentElement.querySelector('.checkbox-error-message'),
+      },
+    );
+} catch (e) {}
+
+try {
+  const validatorFooter = new JustValidate('.footer__form');
+
+  validatorFooter
+    .addField(
+      '#footer__email',
+      [
+        {
+          rule: 'required',
+        },
+        {
+          rule: 'email',
+        },
+      ],
+      {
+        errorsContainer: document
+          .querySelector('#footer__email')
+          .parentElement.querySelector('.email-error-message'),
+      },
+    )
+    .addField(
+      '#footer__checkbox',
+      [
+        {
+          rule: 'required',
+        },
+      ],
+      {
+        errorsContainer: document
+          .querySelector('#footer__checkbox')
+          .parentElement.parentElement.querySelector('.check-error-message'),
       },
     );
 } catch (e) {}
