@@ -60,6 +60,21 @@
     &__title {
       padding-left: 571px;
     }
+    &__cta {
+      // animation-name: slideIn;
+      // animation-duration: 3s;
+      // animation-iteration-count: infinite;
+      animation: slideIn 3s;
+    }
+  }
+}
+
+@keyframes slideIn {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0%);
   }
 }
 
